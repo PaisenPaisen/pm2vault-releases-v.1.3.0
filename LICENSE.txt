@@ -1,0 +1,45 @@
+﻿PM² Vault — UMOWA LICENCYJNA UŻYTKOWNIKA KOŃCOWEGO (FREEWARE EULA)
+Copyright (c) 2026 Michał Dębek. Wszelkie prawa zastrzeżone.
+
+1. UDZIELENIE LICENCJI
+Autor udziela Użytkownikowi niewyłącznej, nieprzenoszalnej, bezpłatnej licencji na instalowanie i używanie oprogramowania PM² Vault (dalej: „Oprogramowanie”) zarówno do celów prywatnych, edukacyjnych, jak i komercyjnych (w tym w organizacjach i firmach).
+
+2. OGRANICZENIA
+Użytkownik nie ma prawa do:
+- sprzedaży, wynajmu, dzierżawy ani odpłatnej redystrybucji Oprogramowania,
+- dekompilacji, dezasemblacji, inżynierii wstecznej (reverse engineering) ani modyfikowania plików binarnych Oprogramowania,
+- usuwania lub zmieniania informacji o prawach autorskich, znakach towarowych i licencji.
+Bezpłatna redystrybucja jest dozwolona wyłącznie w oryginalnej, niezmodyfikowanej formie instalatora z zachowaniem niniejszego pliku licencji.
+
+3. METODYKA PM²
+PM² Vault jest niezależnym narzędziem wspierającym pracę z metodyką PM². Projekt nie jest oficjalnie powiązany z Komisją Europejską ani przez nią zatwierdzony.
+
+4. WYŁĄCZENIE GWARANCJI I ODPOWIEDZIALNOŚCI („AS IS”)
+Oprogramowanie jest dostarczane w stanie „TAKIM, W JAKIM JEST” („AS IS”), bez jakichkolwiek gwarancji, wyraźnych ani dorozumianych. Autor nie ponosi odpowiedzialności za jakiekolwiek szkody bezpośrednie, pośrednie, utratę danych lub przerwę w działalności wynikające z używania lub niemożności używania Oprogramowania. Użytkownik odpowiada za regularne tworzenie kopii zapasowych swoich baz danych.
+
+5. SKŁADNIKI PODMIOTÓW TRZECICH
+Oprogramowanie korzysta z bibliotek podmiotów trzecich podlegających ich własnym licencjom, wymienionych w pliku THIRD-PARTY-NOTICES.txt.
+
+================================================================================
+
+PM² Vault — END USER LICENSE AGREEMENT (FREEWARE EULA)
+Copyright (c) 2026 Michał Dębek. All rights reserved.
+
+1. GRANT OF LICENSE
+The Author grants the User a non-exclusive, non-transferable, royalty-free license to install and use the PM² Vault software (the "Software") for personal, educational, and commercial purposes (including within companies and organizations).
+
+2. RESTRICTIONS
+The User may NOT:
+- sell, rent, lease, or commercially redistribute the Software for a fee,
+- decompile, disassemble, reverse engineer, or modify the binary files of the Software,
+- remove or alter any copyright, trademark, or license notices.
+Free redistribution is permitted only in the original, unmodified installer package accompanied by this license file.
+
+3. PM² METHODOLOGY DISCLAIMER
+PM² Vault is an independent tool designed to support the PM² methodology. It is not affiliated with, endorsed by, or sponsored by the European Commission.
+
+4. DISCLAIMER OF WARRANTY AND LIABILITY ("AS IS")
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, DATA LOSS, OR BUSINESS INTERRUPTION ARISING FROM THE USE OF OR INABILITY TO USE THE SOFTWARE. The User is solely responsible for maintaining backups of their data.
+
+5. THIRD-PARTY COMPONENTS
+This Software includes third-party libraries subject to their respective licenses, listed in THIRD-PARTY-NOTICES.txt.
